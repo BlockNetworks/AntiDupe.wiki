@@ -1,0 +1,1 @@
+To download this plugin, download the latest build from [Poggit](https://poggit.pmmp.io/ci/IceCruelStuff/AntiDupe)
